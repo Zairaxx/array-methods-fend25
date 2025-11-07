@@ -82,3 +82,68 @@ let products = [{
 products.sort((a,b) => a.price - b.price);
 
 console.log(products);
+
+// ÖVNINGSUPPGIFT 5
+
+//1. For
+
+let names = ["Hanna","Brandon","Gertrud","Harry","Joakim","Brandon"];
+
+
+// names.forEach(name => console.log(name));
+
+//2. Map
+
+let numberArray = [10,22,8,6,4,2,1,3,5,7,9,31];
+
+let doubled = numberArray.map(num => num*2);
+// console.log(doubled);
+
+//3. Filter
+
+let evenNumbers = numberArray.filter((num) => {return num % 2 === 0})
+// console.log(evenNumbers);
+
+//4. Reduce
+
+let total = numberArray.reduce((acc,curr) => {return acc+curr});
+// console.log(total);
+
+//5. Find
+
+let above10 = numberArray.find(num => num>20);
+
+// console.log(above10);
+
+//6. findIndex
+
+let myIndex = names.findIndex((name) => name === "Brandon");
+// console.log(myIndex);
+
+
+//7. 
+let isAnyNegative = numberArray.some(num => num < 0 );
+
+// console.log(isAnyNegative);
+//8. 
+
+let allArePositive = numberArray.every((num) => num > 0);
+// console.log(allArePositive);
+
+//9. Push & Pop();
+
+// numberArray.unshift(99);
+let pushReturn = numberArray.push(99,100,101);
+
+let popReturn = numberArray.pop();
+// numberArray.shift();
+
+console.log(pushReturn, popReturn);
+console.log(numberArray);
+
+//sort
+
+numberArray.sort((a,b)=> a-b)
+console.log(numberArray);
+
+//Array-methods SLUT
